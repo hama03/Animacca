@@ -1,24 +1,34 @@
-# README
+# animecca_api
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+AnimeccaのRuby on Rails APIです。開発・テスト・現在の本番設定はSQLiteを使用します。
 
-Things you may want to cover:
+## 開発
 
-* Ruby version
+```bash
+bundle install
+./bin/rails db:prepare
+./bin/rails db:seed
+./bin/rails server -p 3001
+```
 
-* System dependencies
+## テスト
 
-* Configuration
+```bash
+./bin/rails db:test:prepare
+./bin/rails test
+```
 
-* Database creation
+## CORS
 
-* Database initialization
+既定では `http://localhost:3000` を許可します。複数指定する場合はカンマで区切ります。
 
-* How to run the test suite
+```bash
+CORS_ORIGINS=http://localhost:3000,https://example.com
+```
 
-* Services (job queues, cache servers, search engines, etc.)
+## 主な実装
 
-* Deployment instructions
-
-* ...
+- `app/models/mecca.rb`: 入力チェック、検索、タイムコード表示
+- `app/controllers/meccas_controller.rb`: CRUD API
+- `db/migrate/`: テーブル定義
+- `test/`: モデル・APIテスト
