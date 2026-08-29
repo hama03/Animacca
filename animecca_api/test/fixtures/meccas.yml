@@ -1,0 +1,23 @@
+lake:
+  anime_title: ゆるキャン△
+  episode: 1
+  scene_minutes: 8
+  scene_seconds: 42
+  name: 本栖湖 浩庵キャンプ場
+  description: 湖越しに富士山を望める場所です。
+  address: 山梨県南巨摩郡身延町中ノ倉2926
+  prefecture: 山梨県
+  latitude: 35.4599160
+  longitude: 138.5744180
+
+bridge:
+  anime_title: あの日見た花の名前を僕達はまだ知らない。
+  episode: 1
+  scene_minutes: 19
+  scene_seconds: 10
+  name: 旧秩父橋
+  description: 秩父を代表する作品ゆかりの橋です。
+  address: 埼玉県秩父市阿保町
+  prefecture: 埼玉県
+  latitude: 36.0141930
+  longitude: 139.0978390
